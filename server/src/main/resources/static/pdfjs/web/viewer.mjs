@@ -13888,8 +13888,9 @@ class PDFPrintService {
     printWatermarkDiv.style.position = 'absolute';
     printWatermarkDiv.style.left = '0px';
     printWatermarkDiv.style.top = '0px';
+    const pageSize = this.pagesOverview[this.currentPage];
     printWatermarkDiv.style.width = '1024px';
-    printWatermarkDiv.style.height = pageSize.height*pageCount+ "px";
+    printWatermarkDiv.style.height = pageSize.height + "px";
     watermarkObj(printWatermarkDiv,watermarkTxt);
     wrapper.appendChild(printWatermarkDiv);
     this.printContainer.append(wrapper);
