@@ -26,7 +26,8 @@ public class KkFileUtils {
         Set<String> set = new HashSet<>();
 
         // 基本路径遍历
-        Collections.addAll(set, "../", "./", "..\\", ".\\", "\\..", "\\.", "..", "...", "....", ".....");
+//        Collections.addAll(set, "../", "./", "..\\", ".\\", "\\..", "\\.", "..", "...", "....", ".....");
+        Collections.addAll(set, "../", "./", "..\\", ".\\", "\\..", "\\.");
 
         // URL编码的路径遍历
         Collections.addAll(set, "%2e%2e%2f", "%2e%2e/", "..%2f", "%2e%2e%5c", "%2e%2e\\", "..%5c",
